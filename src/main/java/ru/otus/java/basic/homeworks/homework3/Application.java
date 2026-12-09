@@ -8,11 +8,13 @@ public class Application {
 
     public static void sumAndPrint() {
         int a = 1;
-        int b = 2;
+        int b = 5;
         System.out.println(a + " + " + b + " = " + (a + b));
     }
 
     public static void printJavaThreeTimes() {
+        System.out.println("Java");
+        System.out.println("Java");
         System.out.println("Java");
         System.out.println("Java");
         System.out.println("Java");
